@@ -57,3 +57,5 @@ La comprobación del 25 de noviembre de 2026 recuperó los 2,256 archivos origin
 [Consultar resultados, incidencias y archivos de sustitución](catalogo/VERIFICACION_2026-11-25.md).
 
 [Tabla biológica: edición didáctica, actividades y guía docente](Ciencias_Biologicas/Revision_Didactica_2026-11-25/).
+
+[Entrega de Riemann: dos manuscritos y datos de un millón de filas](catalogo/ENTREGA_RIEMANN_2026-11-28.md)

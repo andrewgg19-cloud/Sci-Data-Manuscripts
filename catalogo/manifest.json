@@ -15551,7 +15551,8 @@
     "source": "HIPOTESIS DE RIEMANN(1).zip!/RH_Compass_Vector_Coordinate_Prime_Signal_2026 (3) - copia.pdf",
     "size": 461582,
     "sha256": "21978f597aa4f589008476dff73d23cc7ed37a8e77bed4c29428a45e6d6ef551",
-    "storage": "direct"
+    "storage": "direct",
+    "git_sha": "468e73b037eb4f395d9bf865288f5cbcf167660f"
   },
   {
     "path": "Hipotesis_de_Riemann/RH_Compass_Vector_Coordinate_Prime_Signal_2026 (3) - copia.tex",
@@ -15908,7 +15909,8 @@
     "source": "HIPOTESIS DE RIEMANN(1).zip!/Riemann_Hypothesis_German_Garcia_Andres_EN_Revised_2026_Polar_Integration - copia.pdf",
     "size": 783089,
     "sha256": "aaa994acdbd8663fae74a0d3d44403ddc6c2ca0c0b13ac3d695a8f54870281c9",
-    "storage": "direct"
+    "storage": "direct",
+    "git_sha": "1ab97fc1987882eef5cbb1361d0ccb9af2e452c2"
   },
   {
     "path": "Hipotesis_de_Riemann/Riemann_Hypothesis_German_Garcia_Andres_EN_Revised_2026_Polar_Integration (1) - copia.pdf",
@@ -16283,6 +16285,13 @@
     "source": "Adjunto de la conversación: ROSETTA_Manuscrito_Dos_Columnas.pdf",
     "size": 263460,
     "sha256": "3b14e1b16ef5b7628ead98f3aa0e5c102c7eb695d722d9004940164aa10c6e7d",
+    "storage": "direct"
+  },
+  {
+    "path": "Hipotesis_de_Riemann/riemann_model_1million.csv",
+    "size": 99369962,
+    "sha256": "306c2d3342ed4a63e58c81a4aa9cfd44c3ce91ca788d890d6fa536b066fb172d",
+    "git_sha": "e942cac69e0ca89d585d7ef61743cd2eea34e99d",
     "storage": "direct"
   }
 ]
