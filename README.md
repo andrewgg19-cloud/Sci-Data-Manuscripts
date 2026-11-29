@@ -20,7 +20,7 @@ Manuscritos, ensayos, código, datos, figuras y realizaciones sonoras reunidos e
 
 ## Descargar y recuperar los archivos grandes
 
-El código, la documentación y numerosos PDF se pueden consultar directamente. El material complementario y los archivos de mayor tamaño se reúnen en paquetes **sin pérdida** para facilitar su publicación. El restaurador recupera los PDF, figuras, tablas y audios restantes en sus rutas originales. El catálogo conserva el tamaño y SHA-256 de cada archivo.
+Los manuscritos y documentos PDF del catálogo se pueden abrir y descargar directamente desde el [índice de PDF](catalogo/MANUSCRITOS_PDF.md). El material complementario se conserva también en paquetes **sin pérdida**; el restaurador recupera los datos, figuras, tablas y audios restantes en sus rutas originales. El catálogo conserva el tamaño y SHA-256 de cada archivo.
 
 Descarga el repositorio completo con **Code → Download ZIP**, descomprímelo y ejecuta con Python 3:
 
