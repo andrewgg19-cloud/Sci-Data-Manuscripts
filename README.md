@@ -4,6 +4,10 @@ Colección de trabajos de **Andrés Germán García**, también firmado como **G
 
 Manuscritos, ensayos, código, datos, figuras y realizaciones sonoras reunidos en las cuatro carpetas iniciales y las incorporaciones de Ciencias Biológicas aportadas por el autor. Se conservan los textos, resultados y versiones originales; los ZIP interiores se despliegan en carpetas terminadas en `_contenido`.
 
+## PDF de acceso directo
+
+[Consultar y descargar los manuscritos y documentos PDF](catalogo/MANUSCRITOS_PDF.md). Los PDF del catálogo original se publican también como archivos directos, con tamaño y SHA-256 comprobados.
+
 ## Explorar los trabajos
 
 | Carpeta | Archivos originales | Índice |

@@ -50,12 +50,12 @@
 - [03_Gravedad_Triadica_Zenodo_contenido/compatibilidad_FLRW.json](03_Gravedad_Triadica_Zenodo_contenido/compatibilidad_FLRW.json)
 - [03_Gravedad_Triadica_Zenodo_contenido/metadatos_propuestos.json](03_Gravedad_Triadica_Zenodo_contenido/metadatos_propuestos.json)
 - [03_Gravedad_Triadica_Zenodo_contenido/verificar_compatibilidad_FLRW.py](03_Gravedad_Triadica_Zenodo_contenido/verificar_compatibilidad_FLRW.py)
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v15_ILLUSTRATED.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v15_ILLUSTRATED.pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v15_ILLUSTRATED.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (1).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%281%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29%20%281%29.pdf)
 - [ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/00_LEER_PRIMERO_ES.txt](ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/00_LEER_PRIMERO_ES.txt)
 - [ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/01_HRG/ARXIV_METADATA_EN.txt](ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/01_HRG/ARXIV_METADATA_EN.txt)
 - [ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/01_HRG/COVER_LETTER_EPJ_PLUS_EN.txt](ArXiv_and_Journal_Package_EN_contenido/ArXiv_and_Journal_Package_EN/01_HRG/COVER_LETTER_EPJ_PLUS_EN.txt)
@@ -1018,7 +1018,7 @@
 - [Destino_Termodinamico_Barion_Antibarion_ES (1).pdf](Destino_Termodinamico_Barion_Antibarion_ES%20%281%29.pdf)
 - [Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/fuentes/adjuntos/Destino_Termodinamico_Barion_Antibarion_ES.pdf](Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/fuentes/adjuntos/Destino_Termodinamico_Barion_Antibarion_ES.pdf)
 - [Destino_Termodinamico_Barion_Antibarion_ES.pdf](Destino_Termodinamico_Barion_Antibarion_ES.pdf)
-- `EPJP-S-26-08600.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [EPJP-S-26-08600.pdf](EPJP-S-26-08600.pdf)
 - [EPJP-S-26-08672.pdf](EPJP-S-26-08672.pdf)
 - [Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/Auditoria_HRG_evaporacion_residuo_2026-10-18.pdf](Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/Auditoria_HRG_evaporacion_residuo_2026-10-18.pdf)
 - [Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/LEEME.txt](Evidencia_auditoria_HRG_evaporacion_residuo_2026-10-18_contenido/LEEME.txt)
@@ -1132,22 +1132,22 @@
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (2).pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026%20%282%29.pdf)
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (3).pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026%20%283%29.pdf)
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (4).pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026%20%284%29.pdf)
-- `Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (5).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (5).pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026%20%285%29.pdf)
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026_REVISION_ACADEMICA.pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026_REVISION_ACADEMICA.pdf)
-- `Manuscrito_Red_Aritmetica_Multiescala_Primos (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Manuscrito_Red_Aritmetica_Multiescala_Primos (1).pdf](Manuscrito_Red_Aritmetica_Multiescala_Primos%20%281%29.pdf)
+- [Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf](Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO - copia.pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20-%20copia.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (1).pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20%281%29.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (2).pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20%282%29.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf)
 - `onda_prima_relativista.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Operadores_Canales_Primos_Compacto_ES (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Operadores_Canales_Primos_Compacto_ES (1).pdf](Operadores_Canales_Primos_Compacto_ES%20%281%29.pdf)
 - `perfiles_1000_primos_9_36_144_288Hz.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `perfiles_9_36_144Hz_primos.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - [Planck_Compton_contraste_independiente.pdf](Planck_Compton_contraste_independiente.pdf)
 - [Planck-Compton-Corregido.pdf](Planck-Compton-Corregido.pdf)
 - [Prime_Network_Interacting_Spectral_Hamiltonian_2026_EXPANDED.pdf](Prime_Network_Interacting_Spectral_Hamiltonian_2026_EXPANDED.pdf)
-- `Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf](Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf)
 - [Proposal_Descriptive_Mechanism_Asymptotic_Wave_Matrix_Formalism_2026 (3).tex](Proposal_Descriptive_Mechanism_Asymptotic_Wave_Matrix_Formalism_2026%20%283%29.tex)
 - `PSD_red_1000_primos.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - [Puente_Operador_Singularidad_Riemann_COMPACTO_2026.pdf](Puente_Operador_Singularidad_Riemann_COMPACTO_2026.pdf)
@@ -1155,7 +1155,7 @@
 - `red_1000_primos_escalas_9_288Hz_regreso (1).png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `red_1000_primos_escalas_9_288Hz_regreso.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `red_primos_escalas_9_a_144Hz_y_regreso.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf](RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7 - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7%20-%20copia.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7 (2) - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7%20%282%29%20-%20copia.pdf)
 - [verificacion_autocorrelacion.csv](verificacion_autocorrelacion.csv)

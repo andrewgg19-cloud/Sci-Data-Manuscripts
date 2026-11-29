@@ -3,14 +3,14 @@
 Índice de los archivos aportados por el autor.
 
 - [GERMAN_GAMMA_V5_5_FORMULACION_SOBREVIVIENTE.md](GERMAN_GAMMA_V5_5_FORMULACION_SOBREVIVIENTE.md)
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (3).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v16_FORMAL_DECLARATION.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (1).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%281%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (1).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29%20%281%29%20%281%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (2).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29%20%281%29%20%282%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1) (3).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29%20%281%29%20%283%29.pdf)
+- [Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED (2) (1).pdf](Analytic_Operator_Framework_RH_German_Garcia_Andres_EN_v17_CORRECTED%20%282%29%20%281%29.pdf)
 - `boxcounting_1000_primos_vs_fases_aleatorias.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - [comparacion_Berry_red_1000_primos.csv](comparacion_Berry_red_1000_primos.csv)
 - [Hamiltoniano_Primo_Localizacion_Coherente_German_Garcia_Andres.pdf](Hamiltoniano_Primo_Localizacion_Coherente_German_Garcia_Andres.pdf)
@@ -18,24 +18,24 @@
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026.pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026.pdf)
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026 (2).pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026%20%282%29.pdf)
 - [Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026_REVISION_ACADEMICA.pdf](Hamiltoniano_Primo_Localizacion_Coherente_Manuscrito_2026_REVISION_ACADEMICA.pdf)
-- `Manuscrito_Red_Aritmetica_Multiescala_Primos (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Manuscrito_Red_Aritmetica_Multiescala_Primos (1).pdf](Manuscrito_Red_Aritmetica_Multiescala_Primos%20%281%29.pdf)
+- [Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf](Manuscrito_Red_Aritmetica_Multiescala_Primos.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO - copia.pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20-%20copia.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (1).pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20%281%29.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO (2).pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO%20%282%29.pdf)
+- [Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf](Marco_Analitico_Operatorio_RH_German_Garcia_Andres_ES_v9_ILUSTRADO.pdf)
 - `onda_prima_relativista - copia.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Operadores_Canales_Primos_Compacto_ES (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Operadores_Canales_Primos_Compacto_ES.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Operadores_Canales_Primos_Compacto_ES (1).pdf](Operadores_Canales_Primos_Compacto_ES%20%281%29.pdf)
+- [Operadores_Canales_Primos_Compacto_ES.pdf](Operadores_Canales_Primos_Compacto_ES.pdf)
 - `perfiles_1000_primos_9_36_144_288Hz.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf](Prime_Operators_Spectral_Symmetry_Riemann_Xi.pdf)
 - `PSD_red_1000_primos.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - [Puente_Operador_Singularidad_Riemann_COMPACTO_2026.pdf](Puente_Operador_Singularidad_Riemann_COMPACTO_2026.pdf)
 - [Puente_Operador_Singularidad_Riemann_CORREGIDO_2026.pdf](Puente_Operador_Singularidad_Riemann_CORREGIDO_2026.pdf)
 - `red_1000_primos_escalas_9_288Hz_regreso (1).png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `red_1000_primos_escalas_9_288Hz_regreso.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `red_primos_escalas_9_a_144Hz_y_regreso.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf](RH_Master_Manuscript_FINAL_2026_ELEGANT_MUSICAL_BRIDGE.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7 - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7%20-%20copia.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7 (1) - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7%20%281%29%20-%20copia.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7 (2) - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v7%20%282%29%20-%20copia.pdf)
@@ -50,20 +50,20 @@
 - [certify_zeta_zeros_arb - copia.py](certify_zeta_zeros_arb%20-%20copia.py)
 - `Mapa_Primo_32_Notas_Piano.wav` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `Modo monopolar_ respiración esférica - copia.png` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_COMPACTO_OPERADOR_ADJUNTO_INTEGRADO_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (2).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (3).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (4).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (5).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (6).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (7).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (8).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_PAPER_COMPLETO_DOI_22865793.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026 (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_CONSOLIDATED_PROOFS_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [OPERABILITY_RIEMANN_COMPACTO_OPERADOR_ADJUNTO_INTEGRADO_2026.pdf](OPERABILITY_RIEMANN_COMPACTO_OPERADOR_ADJUNTO_INTEGRADO_2026.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (1).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%281%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (2).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%282%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (3).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%283%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (4).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%284%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (5).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%285%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (6).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%286%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (7).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%287%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026 (8).pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026%20%288%29.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026.pdf](OPERABILITY_RIEMANN_PAPER_COMPACTO_FORMATO_CIENTIFICO_2026.pdf)
+- [OPERABILITY_RIEMANN_PAPER_COMPLETO_DOI_22865793.pdf](OPERABILITY_RIEMANN_PAPER_COMPLETO_DOI_22865793.pdf)
+- [OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026 (1).pdf](OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026%20%281%29.pdf)
+- [OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026.pdf](OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_COMPACT_INTEGRATED_2026.pdf)
+- [OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_CONSOLIDATED_PROOFS_2026.pdf](OPERABILITY_RIEMANN_ZETA_PRIME_NUMBERS_CONSOLIDATED_PROOFS_2026.pdf)
 - [paquete_tambor_aritmetico - copia_contenido/LEEME.md](paquete_tambor_aritmetico%20-%20copia_contenido/LEEME.md)
 - [paquete_tambor_aritmetico - copia_contenido/construir_tambor_aritmetico.py](paquete_tambor_aritmetico%20-%20copia_contenido/construir_tambor_aritmetico.py)
 - `paquete_tambor_aritmetico - copia_contenido/tambor_aritmetico.mp3` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
@@ -74,16 +74,16 @@
 - `partitura_10001_primos_logaritmica (1).wav` — datos completos disponibles mediante el restaurador; SHA-256 `6915514805f80d9f0f97045aa48300c884065a0255c72f904d77198689d1c851`.
 - `partitura_10001_primos_logaritmica.wav` — datos completos disponibles mediante el restaurador; SHA-256 `6915514805f80d9f0f97045aa48300c884065a0255c72f904d77198689d1c851`.
 - `partitura_primos_primeros_100_excerpt.wav` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Prime_Channel_Operators_Compact_EN.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Prime_Channel_Operators_Compact_EN.pdf](Prime_Channel_Operators_Compact_EN.pdf)
 - [Prime_Weighted_Angular_Gating_Riemann_Zeros_German_Garcia_Andres - copia.pdf](Prime_Weighted_Angular_Gating_Riemann_Zeros_German_Garcia_Andres%20-%20copia.pdf)
 - `primos_interseccion_fase_amplitud - copia.mp3` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - `primos_interseccion_fase_amplitud (1) - copia.mp3` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
 - [README_ZENODO_Riemann_v9 - copia.txt](README_ZENODO_Riemann_v9%20-%20copia.txt)
 - [README_ZENODO_Riemann_v9 (1) - copia.txt](README_ZENODO_Riemann_v9%20%281%29%20-%20copia.txt)
 - [Riemann_Zenodo_deposit_package_v9 - copia_contenido/README_ZENODO_Riemann_v9.txt](Riemann_Zenodo_deposit_package_v9%20-%20copia_contenido/README_ZENODO_Riemann_v9.txt)
-- `RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 (1) - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 (1)AGGVF - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 - copia.pdf](RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026%20-%20copia.pdf)
+- [RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 (1) - copia.pdf](RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026%20%281%29%20-%20copia.pdf)
+- [RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026 (1)AGGVF - copia.pdf](RH_Amplitude_Phase_Invariant_Cell_Criterion_FINAL_2026%20%281%29AGGVF%20-%20copia.pdf)
 - [RH_Amplitude_Phase_Riemann_Proof_FINAL_WITH_IMPLICATIONS - copia.pdf](RH_Amplitude_Phase_Riemann_Proof_FINAL_WITH_IMPLICATIONS%20-%20copia.pdf)
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20-%20copia.pdf)
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (1) - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%281%29%20-%20copia.pdf)
@@ -93,9 +93,9 @@
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (2) - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%282%29%20-%20copia.pdf)
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (3) - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%283%29%20-%20copia.pdf)
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (3) - copia.tex](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%283%29%20-%20copia.tex)
-- `RH_Compass_Vector_Coordinate_Prime_Signal_2026 (8) - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Compass_Vector_Coordinate_Prime_Signal_2026 (8)AGGVF - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RH_Compass_Vector_Coordinate_Prime_Signal_2026_v15_verified - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (8) - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%288%29%20-%20copia.pdf)
+- [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (8)AGGVF - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%288%29AGGVF%20-%20copia.pdf)
+- [RH_Compass_Vector_Coordinate_Prime_Signal_2026_v15_verified - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026_v15_verified%20-%20copia.pdf)
 - [RH_Compass_Vector_Coordinate_Prime_Signal_2026 (9) - copia.pdf](RH_Compass_Vector_Coordinate_Prime_Signal_2026%20%289%29%20-%20copia.pdf)
 - [Riemann_cierre_reversible_y_comprobaciones - copia.pdf](Riemann_cierre_reversible_y_comprobaciones%20-%20copia.pdf)
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_DOI_v10 - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_DOI_v10%20-%20copia.pdf)
@@ -108,7 +108,7 @@
 - [Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v5 (1) - copia.pdf](Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v5%20%281%29%20-%20copia.pdf)
 - [RIEMANN_FINAL_TIPOGRAFIA_LATIN_MODERN_ZENODO.pdf](RIEMANN_FINAL_TIPOGRAFIA_LATIN_MODERN_ZENODO.pdf)
 - [RIEMANN_FINAL_ZENODO_DOI_22865793.pdf](RIEMANN_FINAL_ZENODO_DOI_22865793.pdf)
-- `RIEMANN_FRAMEWORK_INTEGRATED_SMITH_CELLS_PASSIVITY_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RIEMANN_FRAMEWORK_INTEGRATED_SMITH_CELLS_PASSIVITY_2026.pdf](RIEMANN_FRAMEWORK_INTEGRATED_SMITH_CELLS_PASSIVITY_2026.pdf)
 - [Riemann_German_function_reproducibility_package_v1.2 - copia_contenido/Riemann_German_function_reproducibility_package_v1.2/critical_line_zero_ordinates_first_15.json](Riemann_German_function_reproducibility_package_v1.2%20-%20copia_contenido/Riemann_German_function_reproducibility_package_v1.2/critical_line_zero_ordinates_first_15.json)
 - [Riemann_German_function_reproducibility_package_v1.2 - copia_contenido/Riemann_German_function_reproducibility_package_v1.2/requirements.txt](Riemann_German_function_reproducibility_package_v1.2%20-%20copia_contenido/Riemann_German_function_reproducibility_package_v1.2/requirements.txt)
 - [Riemann_German_function_reproducibility_package_v1.2 - copia_contenido/Riemann_German_function_reproducibility_package_v1.2/LICENSE_CODE.txt](Riemann_German_function_reproducibility_package_v1.2%20-%20copia_contenido/Riemann_German_function_reproducibility_package_v1.2/LICENSE_CODE.txt)
@@ -131,13 +131,13 @@
 - [Riemann_German_Garcia_Andres_AMS - copia.pdf](Riemann_German_Garcia_Andres_AMS%20-%20copia.pdf)
 - [Riemann_German_Garcia_Andres_AMS_MONOPOLO_v3 - copia.pdf](Riemann_German_Garcia_Andres_AMS_MONOPOLO_v3%20-%20copia.pdf)
 - [Riemann_German_Garcia_Andres_CLEAN_SCIENTIFIC_2026_CON_GRAFICAS - copia.pdf](Riemann_German_Garcia_Andres_CLEAN_SCIENTIFIC_2026_CON_GRAFICAS%20-%20copia.pdf)
-- `Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 (1) - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 (2) - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Riemann_German_Garcia_Andres_v13 - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Riemann_German_Garcia_Andres_v13_ES - copia.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 - copia.pdf](Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026%20-%20copia.pdf)
+- [Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 (1) - copia.pdf](Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026%20%281%29%20-%20copia.pdf)
+- [Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026 (2) - copia.pdf](Riemann_German_Garcia_Andres_MANUSCRITO_INTEGRAL_CONSOLIDADO_2026%20%282%29%20-%20copia.pdf)
+- [Riemann_German_Garcia_Andres_v13 - copia.pdf](Riemann_German_Garcia_Andres_v13%20-%20copia.pdf)
+- [Riemann_German_Garcia_Andres_v13_ES - copia.pdf](Riemann_German_Garcia_Andres_v13_ES%20-%20copia.pdf)
 - [Riemann_German_Monopolar_Nodal_Framework_2026 - copia.tex](Riemann_German_Monopolar_Nodal_Framework_2026%20-%20copia.tex)
-- `Riemann_German_Monopolar_Nodal_Framework_2026 - copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/Riemann_German_Monopolar_Nodal_Framework_2026.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Riemann_German_Monopolar_Nodal_Framework_2026 - copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/Riemann_German_Monopolar_Nodal_Framework_2026.pdf](Riemann_German_Monopolar_Nodal_Framework_2026%20-%20copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/Riemann_German_Monopolar_Nodal_Framework_2026.pdf)
 - [Riemann_German_Monopolar_Nodal_Framework_2026 - copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/Riemann_German_Monopolar_Nodal_Framework_2026.tex](Riemann_German_Monopolar_Nodal_Framework_2026%20-%20copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/Riemann_German_Monopolar_Nodal_Framework_2026.tex)
 - [Riemann_German_Monopolar_Nodal_Framework_2026 - copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/build_monopolar_nodal_final.py](Riemann_German_Monopolar_Nodal_Framework_2026%20-%20copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/build_monopolar_nodal_final.py)
 - [Riemann_German_Monopolar_Nodal_Framework_2026 - copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/MANIFEST_MONOPOLAR_NODAL_FINAL.json](Riemann_German_Monopolar_Nodal_Framework_2026%20-%20copia_contenido/Riemann_German_Monopolar_Nodal_Framework_2026/MANIFEST_MONOPOLAR_NODAL_FINAL.json)
@@ -164,8 +164,8 @@
 - [RIEMANN_MANUSCRITO_FINAL_ZENODO_2026 (1).pdf](RIEMANN_MANUSCRITO_FINAL_ZENODO_2026%20%281%29.pdf)
 - [RIEMANN_MANUSCRITO_FINAL_ZENODO_2026.pdf](RIEMANN_MANUSCRITO_FINAL_ZENODO_2026.pdf)
 - `riemann_model_1million - copia.csv` — datos completos disponibles mediante el restaurador; SHA-256 `306c2d3342ed4a63e58c81a4aa9cfd44c3ce91ca788d890d6fa536b066fb172d`.
-- `RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793 (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793 (1).pdf](RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793%20%281%29.pdf)
+- [RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793.pdf](RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793.pdf)
 - [Riemann_Zenodo_deposit_package_v9 - copia_contenido/Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v9.tex](Riemann_Zenodo_deposit_package_v9%20-%20copia_contenido/Riemann_Comprobacion_y_ampliacion_Hipotesis_de_Riemann_German_Garcia_Andres_AMS_v9.tex)
 - [Riemann_Zenodo_deposit_package_v9 - copia_contenido/Riemann_graph_method_reproducible.py](Riemann_Zenodo_deposit_package_v9%20-%20copia_contenido/Riemann_graph_method_reproducible.py)
 - [Riemann_Zenodo_deposit_package_v9 - copia_contenido/ZENODO_metadata_Riemann_v9.json](Riemann_Zenodo_deposit_package_v9%20-%20copia_contenido/ZENODO_metadata_Riemann_v9.json)
@@ -173,9 +173,9 @@
 - [ZENODO_metadata_Riemann_v9 (1) - copia.json](ZENODO_metadata_Riemann_v9%20%281%29%20-%20copia.json)
 - `secuencia_10001_primos - copia.mp3` — datos completos disponibles mediante el restaurador; SHA-256 `2f763c0e79d21fffd3a79299d455a0dee6492b92d615b77fa221e31e3a282d47`.
 - [Short-Exact-Theorems-German-Garcia - copia.pdf](Short-Exact-Theorems-German-Garcia%20-%20copia.pdf)
-- `Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL (1).pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
-- `Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL_DOI_22755697.pdf` — archivo completo disponible mediante `python restaurar_archivos_grandes.py`.
+- [Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL (1).pdf](Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL%20%281%29.pdf)
+- [Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL.pdf](Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL.pdf)
+- [Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL_DOI_22755697.pdf](Symmetry_Invariant_Cells_Spectral_Criteria_Riemann_Zeros_EN_EDITORIAL_DOI_22755697.pdf)
 - [ZENODO_METADATA_BILINGUAL - copia.json](ZENODO_METADATA_BILINGUAL%20-%20copia.json)
 - [ZENODO_METADATA_BILINGUAL (1) - copia.json](ZENODO_METADATA_BILINGUAL%20%281%29%20-%20copia.json)
 - [VERSION_CANONICA_RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793(1)(1).pdf](VERSION_CANONICA_RIEMANN_PRIME_CHANNEL_MASTER_COMPACT_DOI_22865793%281%29%281%29.pdf)
