@@ -25,12 +25,7 @@
     "source": "Adjunto de la conversación: Riemann_Maestro_Revisado_ES (1).pdf",
     "size": 17186444,
     "sha256": "4388bd1db9102cfc5a7a65ac6b8338d5e40ec479f73eaa072b27130ca5c98310",
-    "storage": "direct",
-    "parts": [
-      "_transferencia_manuscritos_2026-11-28/maestro-es.part-001",
-      "_transferencia_manuscritos_2026-11-28/maestro-es.part-002",
-      "_transferencia_manuscritos_2026-11-28/maestro-es.part-003"
-    ]
+    "storage": "direct"
   },
   {
     "path": "Hipotesis_de_Riemann/Incorporaciones_2026-11-28/VERSION_CORREGIDA_RIEMANN_PRIME_CHANNEL_MASTER_2026.pdf",
