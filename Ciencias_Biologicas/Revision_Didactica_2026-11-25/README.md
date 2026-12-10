@@ -1,5 +1,9 @@
 # Tabla de lectura biológica — edición didáctica
 
+## Acceso gratuito para consulta pública
+
+[Ir al índice de consulta de los 118 elementos](../CONSULTA_GRATUITA.md). Los PDF, guías y datos de esta edición se encuentran disponibles públicamente sin pago ni registro. Se conserva la autoría y no se incorpora una licencia de reutilización nueva.
+
 Andrés Germán García · 25 noviembre 2026
 
 ## Material para alumnos y maestros
