@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEP-IA | Propuesta educativa y demostración piloto independiente · 09/12/2026</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .hidden { display:none !important; } /* fallback for offline review */
+    @media print {
+      body > *:not(#print-sheet) { display: none !important; }
+      #print-sheet {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      @page {
+        size: letter;
+        margin: 1.6cm;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+  <div role="note" style="background:#fff7ed;color:#7c2d12;padding:10px 20px;text-align:center;font-size:13px;border-bottom:1px solid #fdba74;line-height:1.5">
+    <strong>DEMOSTRACIÓN PILOTO INDEPENDIENTE · v0.2.0 · 09/12/2026</strong> · No es un portal oficial de la SEP. Las respuestas del tutor son simuladas; no hay IA conectada. No introduzca datos personales de estudiantes.
+  </div>
+
+
+  <!-- Encabezado Institucional -->
+  <header class="bg-emerald-950 text-white border-b border-emerald-800 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-400 text-emerald-950">Propuesta Educativa</span>
+          <span class="text-xs text-emerald-200">Propuesta en evaluación · Referencias Plan 2022 y MCCEMS por verificar</span>
+        </div>
+        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight mt-0.5">Propuesta SEP-IA: Sistema de Apoyo Curricular Regulado</h1>
+      </div>
+
+      <!-- Navegación Principal -->
+      <nav class="flex flex-wrap items-center gap-1.5 bg-emerald-900/80 p-1 rounded-xl border border-emerald-700/60 self-start md:self-auto">
+        <button id="tab-proposal" type="button" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-emerald-950 shadow-sm transition">
+          1. Propuesta Ejecutiva
+        </button>
+        <button id="tab-student" type="button" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-emerald-100 hover:bg-emerald-800/70 transition">
+          2. Demo Estudiante
+        </button>
+        <button id="tab-teacher" type="button" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-emerald-100 hover:bg-emerald-800/70 transition">
+          3. Demo Docente
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6 flex-1">
+
+    <!-- ========================================================= -->
+    <!-- VISTA 1: PROPUESTA EJECUTIVA PARA AUTORIDADES             -->
+    <!-- ========================================================= -->
+    <section id="view-proposal" class="space-y-6">
+      <!-- Hero / Resumen Ejecutivo -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+              Documento Técnico de Presentación Institucional
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+              Integración regulada de Inteligencia Artificial vinculada a los Libros de Texto Gratuitos y al trabajo presencial en libreta
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Esta propuesta plantea un entorno digital regulado por nivel educativo, orientado a reducir el copiado automatizado, aligerar la carga administrativa del docente y priorizar lectura, escritura manuscrita y defensa oral en el aula. La presente página es una demostración simulada, sin validación institucional ni conexión a una IA.
+            </p>
+          </div>
+          <div class="flex flex-col gap-2.5 shrink-0">
+            <button type="button" onclick="switchView('student')" class="px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-semibold shadow-sm transition text-center">
+              Probar Tutor Anti-Copiado →
+            </button>
+            <button type="button" onclick="switchView('teacher')" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold transition text-center">
+              Ver Planeación Docente (8 Pasos) →
+            </button>
+            <button id="btn-print-proposal" type="button" class="px-4 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-semibold transition inline-flex items-center justify-center gap-1.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/></svg>
+              Imprimir Ficha Ejecutiva (PDF)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Pilares Operativos -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-800 flex items-center justify-center font-extrabold text-sm">01</div>
+          <h3 class="text-base font-bold text-slate-900">Bloqueo Socrático Anti-Plagio</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            El modelo pedagógico propuesto restringe la entrega de tareas resueltas y prioriza preguntas guía vinculadas a libros y programas oficiales. Esta demostración usa respuestas y referencias ilustrativas; no comprueba aún la localización exacta de páginas.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-extrabold text-sm">02</div>
+          <h3 class="text-base font-bold text-slate-900">Aula Presencial Sin Pantallas</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Se propone el sistema como apoyo extraclase y una secuencia presencial de 90 minutos: lectura de pie en voz alta, análisis semántico, esquemas manuscritos en libreta y exposición oral.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-extrabold text-sm">03</div>
+          <h3 class="text-base font-bold text-slate-900">Descarga Administrativa Docente</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Se propone asistir la planeación en 8 pasos: dosificación mensual, glosario morfológico, 4–5 diapositivas base y bancos de reactivos de práctica. La demostración contiene ejemplos editables, sin generación autónoma por IA.
+          </p>
+        </div>
+      </div>
+
+
+      <!-- ANEXO DE ACTUALIZACIÓN 09/12/2026 — PROGRAMA DE PILOTAJE -->
+      <section id="programa-piloto" class="rounded-2xl border border-emerald-200 bg-white p-5 sm:p-6 space-y-4 shadow-sm" aria-labelledby="piloto-titulo">
+        <div class="flex flex-wrap justify-between gap-2 items-start">
+          <div>
+            <p class="text-xs uppercase tracking-widest font-bold text-emerald-800">Protocolo para revisión de autoridades · actualización 09/12/2026</p>
+            <h3 id="piloto-titulo" class="text-lg font-extrabold text-slate-900 mt-1">Programa de evaluación de prueba piloto (propuesto)</h3>
+          </div>
+          <span class="text-xs px-3 py-1 rounded-full border border-amber-300 bg-amber-50 text-amber-900 font-bold">v0.2.0 · Simulación</span>
+        </div>
+        <p class="text-sm text-slate-700">Primera etapa: revisión técnica sin acceso a expedientes de alumnos y sin interacción con menores. El portal demuestra el flujo de trabajo, no una implementación escolar autorizada.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
+          <article class="rounded-xl bg-emerald-50 border border-emerald-100 p-4"><h4 class="font-bold text-emerald-950">Etapa A · Revisión</h4><p class="text-slate-700 mt-1">Examinar la propuesta, identificar responsables y verificar citas del currículo, las páginas de libros y el marco aplicable.</p></article>
+          <article class="rounded-xl bg-emerald-50 border border-emerald-100 p-4"><h4 class="font-bold text-emerald-950">Etapa B · Demostración</h4><p class="text-slate-700 mt-1">Probar perfiles ficticios de estudiante y docente. Evaluar el bloqueo de solicitudes de copiado y la utilidad de la planeación.</p></article>
+          <article class="rounded-xl bg-emerald-50 border border-emerald-100 p-4"><h4 class="font-bold text-emerald-950">Etapa C · Piloto institucional</h4><p class="text-slate-700 mt-1">Solamente después de autorización, revisión curricular y protección de datos, diseñar una evaluación controlada con docentes.</p></article>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-sm">
+          <div>
+            <h4 class="font-bold text-slate-900 mb-2">Criterios propuestos para registrar evidencia</h4>
+            <ul class="list-disc pl-5 text-slate-700 space-y-1">
+              <li>Tasa de solicitudes de copia correctamente redirigidas a preguntas guía.</li>
+              <li>Concordancia de referencias curriculares, verificada por personal docente.</li>
+              <li>Tiempo de preparación de clase antes y después, medido con la misma tarea.</li>
+              <li>Claridad de la interfaz y accesibilidad para distintas necesidades educativas.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-900 mb-2">Condiciones de resguardo y alcance</h4>
+            <ul class="list-disc pl-5 text-slate-700 space-y-1">
+              <li>Usar únicamente casos ficticios en esta etapa; no ingresar datos personales.</li>
+              <li>Revisar adaptaciones de accesibilidad e inclusión antes de pruebas reales.</li>
+              <li>Las respuestas de esta versión están predefinidas y no aprenden ni se almacenan.</li>
+              <li>La prueba no confiere respaldo, certificación o afiliación de SEP ni UNESCO.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+            <!-- Matriz Normativa por Nivel Educativo -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">Arquitectura de Control por Nivel Educativo</h3>
+          <p class="text-xs text-slate-500 mt-0.5">El selector de demostración presenta ejemplos y reglas pedagógicas diferenciadas por nivel; no existe control de identidad ni autorización escolar integrada.</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-50 text-xs uppercase text-slate-600">
+                <th class="py-3 px-4 font-bold">Nivel Educativo</th>
+                <th class="py-3 px-4 font-bold">Marco Curricular</th>
+                <th class="py-3 px-4 font-bold">Regla de Acceso a IA</th>
+                <th class="py-3 px-4 font-bold">Evidencia Obligatoria</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900">Primaria (Fases 3–5)</td>
+                <td class="py-3 px-4 text-slate-600">Plan 2022 · Campos Formativos</td>
+                <td class="py-3 px-4 text-slate-700">Sin uso autónomo; mediado por docente o familia.</td>
+                <td class="py-3 px-4 text-slate-600">Dibujo comentado, vocabulario básico y actividad práctica en libreta.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900">Secundaria (Fase 6)</td>
+                <td class="py-3 px-4 text-slate-600">Plan 2022 · PDA por disciplina</td>
+                <td class="py-3 px-4 text-slate-700">Tutoría guiada fuera del aula con filtro anti-copiado.</td>
+                <td class="py-3 px-4 text-slate-600">Glosario etimológico, ejemplo cotidiano y esquema a mano en clase.</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-semibold text-slate-900">Media Superior (MCCEMS)</td>
+                <td class="py-3 px-4 text-slate-600">Progresiones de Aprendizaje</td>
+                <td class="py-3 px-4 text-slate-700">Simulación socrática y entrenamiento cuantitativo.</td>
+                <td class="py-3 px-4 text-slate-600">Defensa oral en pizarrón (20 min) y reactivos tipo UNAM/IPN/UAM.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Esquema de Evaluación Presencial -->
+      <div class="bg-emerald-950 text-white rounded-2xl p-6 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-5 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-400">Blindaje de Aprendizaje Real</p>
+          <h3 class="text-xl font-bold">Evaluación 100% Presencial</h3>
+          <p class="text-sm text-emerald-100 leading-relaxed">
+            Ninguna tarea generada en computadora recibe calificación directa. La nota proviene exclusivamente del desempeño demostrado frente al docente y el grupo.
+          </p>
+        </div>
+        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="bg-emerald-900/80 border border-emerald-700 rounded-xl p-4">
+            <p class="text-2xl font-extrabold text-amber-400">60%</p>
+            <p class="text-xs font-bold uppercase mt-1">Examen en 3 partes</p>
+            <p class="text-xs text-emerald-200 mt-1">Organizador gráfico (30%), pizarrón guiado (30%) y reactivos tipo admisión (40%).</p>
+          </div>
+          <div class="bg-emerald-900/80 border border-emerald-700 rounded-xl p-4">
+            <p class="text-2xl font-extrabold text-amber-400">20%</p>
+            <p class="text-xs font-bold uppercase mt-1">Libreta Física</p>
+            <p class="text-xs text-emerald-200 mt-1">Esquemas manuscritos, análisis semántico y relatoría diaria en aula.</p>
+          </div>
+          <div class="bg-emerald-900/80 border border-emerald-700 rounded-xl p-4">
+            <p class="text-2xl font-extrabold text-amber-400">20%</p>
+            <p class="text-xs font-bold uppercase mt-1">Defensa Oral</p>
+            <p class="text-xs text-emerald-200 mt-1">Exposición individual de 3–4 minutos sin lectura de diapositivas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SELECTOR CURRICULAR COMPARTIDO (DEMOS ESTUDIANTE/DOCENTE) -->
+    <!-- ========================================================= -->
+    <section id="curriculum-bar" class="hidden bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div class="space-y-1">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Marco Oficial Vigente (SEP) · Entorno de Demostración</p>
+          <div class="flex flex-wrap gap-2 pt-1" id="level-buttons">
+            <button type="button" data-level="primaria" class="level-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+              Primaria (Fases 3–5)
+            </button>
+            <button type="button" data-level="secundaria" class="level-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-emerald-700 bg-emerald-50 text-emerald-900 transition">
+              Secundaria (Fase 6)
+            </button>
+            <button type="button" data-level="media_superior" class="level-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+              Media Superior (MCCEMS)
+            </button>
+          </div>
+        </div>
+        <div class="w-full md:w-80">
+          <label for="topic-select" class="block text-xs font-semibold text-slate-600 mb-1">Asignatura y tema del libro</label>
+          <select id="topic-select" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-600"></select>
+        </div>
+      </div>
+
+      <div id="curriculum-banner" class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VISTA 2: DEMO ESTUDIANTE                                  -->
+    <!-- ========================================================= -->
+    <section id="view-student" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">Tutor de IA sujeto al libro de texto</h2>
+              <p class="text-xs text-slate-500 mt-0.5">No entrega tareas resueltas. Guía con preguntas, ejemplos y referencia directa al programa.</p>
+            </div>
+            <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-100 text-emerald-800">Modo Guiado</span>
+          </div>
+
+          <!-- Botones de prueba rápida -->
+          <div class="mt-4 flex flex-wrap gap-2">
+            <button id="btn-test-copy" type="button" class="text-xs px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 font-medium transition">
+              Probar intento de copiado directo
+            </button>
+            <button id="btn-test-question" type="button" class="text-xs px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 font-medium transition">
+              Probar pregunta válida sobre el tema
+            </button>
+            <button id="btn-test-example" type="button" class="text-xs px-3 py-1.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 font-medium transition">
+              Probar ejemplo cotidiano propio
+            </button>
+          </div>
+
+          <div id="chat-log" class="mt-4 space-y-3 max-h-80 overflow-y-auto pr-1"></div>
+
+          <form id="student-form" class="mt-4 flex flex-col sm:flex-row gap-2">
+            <input id="student-input" type="text" placeholder="Escribe tu duda, pregunta o ejemplo propio..." class="flex-1 rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            <button type="submit" class="px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-semibold transition shrink-0">
+              Consultar tutor
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bitácora para libreta física -->
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-bold text-slate-900">Bitácora para libreta física</h2>
+            <span id="steps-badge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">1 / 4 pasos</span>
+          </div>
+          <p class="text-xs text-slate-500 mt-1">Lo que trabajas aquí se pasa a mano a tu libreta para la revisión y el esquema en clase (sin pantallas).</p>
+
+          <div id="student-steps" class="mt-4 space-y-2.5"></div>
+
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-xs font-semibold text-slate-600 uppercase tracking-wide mb-2">Glosario y análisis semántico del tema</p>
+            <div id="glossary-box" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-xs font-semibold text-slate-600 uppercase tracking-wide mb-1.5">Resumen listo para tu libreta</p>
+            <div id="notebook-preview" class="rounded-xl bg-amber-50/70 border border-amber-200/80 p-3 text-xs text-slate-700 space-y-1.5"></div>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+            <button id="btn-print-student" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/></svg>
+              Imprimir ficha de libreta
+            </button>
+            <button id="btn-export-student" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+              Exportar (.txt)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VISTA 3: DEMO DOCENTE                                     -->
+    <!-- ========================================================= -->
+    <section id="view-teacher" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Instructivo de Operaciones Docentes (Asistido por IA)</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Selecciona un apartado para editar o exportar la planeación completa de 8 pasos alineada al tema SEP.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <button id="btn-print-teacher" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/></svg>
+              Imprimir planeación (8 pasos)
+            </button>
+            <button id="btn-export-teacher" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+              Exportar (.md)
+            </button>
+          </div>
+        </div>
+
+        <div id="teacher-step-buttons" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h3 id="teacher-output-title" class="text-sm font-bold text-emerald-900"></h3>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Editable antes de imprimir</span>
+          </div>
+          <textarea id="teacher-output-editor" rows="4" class="w-full rounded-lg border border-slate-300 bg-white p-2.5 text-sm text-slate-800 leading-relaxed focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="text-base font-bold text-slate-900">Secuencia obligada en aula (sin pantallas)</h2>
+            <span id="class-progress-text" class="text-xs font-semibold text-emerald-800">0 / 90 min</span>
+          </div>
+          <div class="w-full bg-slate-100 h-2 rounded-full mt-2 overflow-hidden">
+            <div id="class-progress-bar" class="bg-emerald-700 h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div id="classroom-sequence" class="mt-4 space-y-2"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <h2 class="text-base font-bold text-slate-900 mb-3">Ponderación de evaluación</h2>
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="flex justify-between font-semibold text-slate-800">
+                <span>Examen presencial (3 partes)</span>
+                <span class="text-emerald-800">60%</span>
+              </div>
+              <p class="text-slate-600 mt-1">Organizador gráfico (30%), desarrollo o pizarrón guiado de 20 min (30%) y sección tipo ingreso UNAM/IPN/UAM (40%).</p>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <div>
+                <p class="font-semibold text-slate-800">Proceso en aula y libreta</p>
+                <p class="text-slate-600">Esquemas interpretativos, glosario y relatoría.</p>
+              </div>
+              <span class="font-bold text-emerald-800 text-sm">20%</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <div>
+                <p class="font-semibold text-slate-800">Participación y defensa oral</p>
+                <p class="text-slate-600">Exposición de 3–4 min y preguntas en pizarrón.</p>
+              </div>
+              <span class="font-bold text-emerald-800 text-sm">20%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página institucional -->
+  <footer class="bg-white border-t border-slate-200 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-500">
+      <p><strong>Portal SEP-IA</strong> · Propuesta pedagógica independiente en revisión, con referencias de la Nueva Escuela Mexicana por validar · v0.2.0 · 09/12/2026.</p>
+      <p>Autoría y desarrollo conceptual: <strong>Andrés Germán García, Maestro en Ciencias</strong></p>
+    </div>
+  </footer>
+
+  <!-- Hoja limpia exclusiva para impresión -->
+  <div id="print-sheet" class="hidden"></div>
+
+  <script>
+    const CURRICULUM = {
+      primaria: {
+        label: 'Primaria (Fases 3–5)',
+        framework: 'Nueva Escuela Mexicana · Plan 2022',
+        policyNote: 'Sin uso autónomo directo; mediado por docente o familia con actividades prácticas.',
+        topics: [
+          {
+            id: 'plato_bien_comer',
+            title: 'Alimentación saludable y Plato del Bien Comer (3°)',
+            campo: 'Saberes y Pensamiento Científico',
+            pda: 'Propone y practica acciones para favorecer una alimentación saludable acorde a su contexto.',
+            bookRef: 'Libro Proyectos de Aula 3° · Págs. 134–143',
+            glossary: ['Nutrimentos', 'Porción', 'Energía', 'Hábito'],
+            sampleCopyReply: 'No puedo darte la lista de respuestas copiada. Revisa la página 136 de tu libro: ¿qué tres grupos de alimentos aparecen en el Plato del Bien Comer y cuáles consumes hoy en casa?',
+            sampleQuestionReply: 'Muy buena pregunta. En tu región, combinar maíz, frijol y calabaza aporta energía y proteínas. ¿Qué alimento de tu desayuno pertenece al grupo de verduras y frutas?',
+            sampleExampleReply: 'Excelente ejemplo cotidiano. Anótalo en tu libreta junto con el dibujo de tu comida y explica por qué elegiste esa porción.',
+            teacherOutputs: {
+              1: 'Temario General: Vida saludable y alimentación en la comunidad (Fase 4, 3° Primaria).',
+              2: 'Temario Desglosado: 1) Grupos del Plato del Bien Comer; 2) Agua simple potable; 3) Productos locales de temporada.',
+              3: 'Plan de Clase Mensual: 4 sesiones semanales de 50 min vinculadas al Campo Formativo Saberes y Pensamiento Científico.',
+              4: 'Diapositivas Base (4): 1. Pregunta inicial; 2. Esquema del Plato del Bien Comer; 3. Ejemplos locales; 4. Actividad en libreta.',
+              5: 'Lista de Conceptos: Nutrimento (sustancia útil para el cuerpo), Porción (cantidad adecuada), Dieta equilibrada.',
+              6: 'Esquema Sugerido: Mapa de 3 ramas (Verduras y frutas / Cereales / Leguminosas y origen animal) en libreta.',
+              7: 'Análisis de Palabras: "Alimentación" (sustantivo derivado de alimento; raíz latina alere: nutrir).',
+              8: 'Reactivos Formativos: 3 preguntas orales y 1 dibujo comentado en libreta sin uso de pantalla.'
+            }
+          }
+        ]
+      },
+      secundaria: {
+        label: 'Secundaria (Fase 6)',
+        framework: 'Nueva Escuela Mexicana · Campos Formativos y PDA',
+        policyNote: 'Tutoría guiada fuera del salón; lectura analítica y esquema a mano en clase.',
+        topics: [
+          {
+            id: 'leyes_gases',
+            title: 'Química (3°): Ley de Boyle y Ley de Avogadro',
+            campo: 'Saberes y Pensamiento Científico',
+            pda: 'Explica el comportamiento de los gases a partir de la relación entre presión, volumen y temperatura.',
+            bookRef: 'Libro Saberes y Pensamiento Científico 3° · Gases',
+            glossary: ['Presión', 'Volumen', 'Temperatura estándar (273 K)', 'Mol', 'Ley combinada'],
+            sampleCopyReply: 'No puedo resolver el cuestionario completo por ti. En la Ley de Boyle la temperatura es constante: si reduces a la mitad el volumen de una jeringa tapada, ¿qué crees que pasa con la presión?',
+            sampleQuestionReply: 'Buena duda. A 273 K (0 °C) y 1 atm, la Ley de Avogadro indica que volúmenes iguales de gases contienen el mismo número de moléculas. ¿Cómo lo explicarías con dos globos del mismo tamaño?',
+            sampleExampleReply: 'Tu ejemplo de la llanta de bicicleta bajo el sol ilustra bien el cambio de presión. Regístralo en tu libreta y prepárate para defenderlo en el pizarrón.',
+            teacherOutputs: {
+              1: 'Temario General: Estado gaseoso y leyes fundamentales (Boyle, Charles, Gay-Lussac y Avogadro).',
+              2: 'Temario Desglosado: 1) Variables P, V, T; 2) Relación inversa P-V (Boyle); 3) Volumen molar y Avogadro; 4) Ley combinada.',
+              3: 'Plan de Clase Mensual: Dosificación de 12 sesiones con práctica en libreta y examen a pizarrón de 20 minutos.',
+              4: 'Diapositivas Base (5): 1. Propósito; 2. Ley de Boyle; 3. Condiciones estándar (273 K); 4. Ejemplos; 5. Reactivos IPN/UNAM.',
+              5: 'Conceptos Clave: Presión (fuerza por unidad de área), Temperatura estándar (273 K = 0 °C), Masa molecular.',
+              6: 'Esquema Sugerido: Cuadro comparativo de las variables constantes y variables proporcionales en cada ley.',
+              7: 'Análisis Semántico: "Compresibilidad" (cualidad de reducir volumen bajo presión; prefijo con- + raíz premere).',
+              8: 'Reactivos Tipo Ingreso (IPN/UNAM): "Calcula la masa molecular del NaCl considerando Na = 23 y Cl = 35.5". Incluye guía de resolución paso a paso.'
+            }
+          },
+          {
+            id: 'democracia_mx',
+            title: 'Ética y Ciudadanía: La democracia en el Estado Mexicano',
+            campo: 'Ética, Naturaleza y Sociedades',
+            pda: 'Analiza los principios, instituciones y procedimientos que garantizan la participación democrática.',
+            bookRef: 'Libro Ética, Naturaleza y Sociedades · Democracia',
+            glossary: ['Jornada', 'Escrutinio', 'Casilla', 'Sufragio', 'Democracia'],
+            sampleCopyReply: 'No redactaré el ensayo ni el glosario por ti. Empieza definiendo con tus palabras qué diferencia hay entre "jornada" y "escrutinio", y dime un ejemplo de cómo se aplica en tu comunidad.',
+            sampleQuestionReply: 'Buen análisis. El escrutinio es el conteo y verificación pública de los votos al cierre de la casilla. ¿Por qué crees que participan ciudadanos vecinos en ese conteo?',
+            sampleExampleReply: 'Ejemplo válido: relacionar la elección de representantes escolares con la casilla y el sufragio libre ayuda a explicar el concepto. Pásalo a tu esquema en libreta.',
+            teacherOutputs: {
+              1: 'Temario General: Sistema político y participación democrática en México.',
+              2: 'Temario Desglosado: 1) Concepto de democracia; 2) Procesos electorales; 3) Instituciones y rendición de cuentas.',
+              3: 'Plan de Clase Mensual: Lectura comentada de pie, análisis semántico y debate grupal guiado.',
+              4: 'Diapositivas Base (4): 1. Frase: "El ignorante afirma, el sabio duda y reflexiona"; 2. Conceptos; 3. Caso México; 4. Cierre.',
+              5: 'Glosario: 1. Jornada, 2. Escrutinio, 3. Casilla, 4. Sufragio.',
+              6: 'Esquema Sugerido: Flujo cronológico de una elección desde la instalación de casilla hasta el escrutinio.',
+              7: 'Análisis Semántico y Morfológico: "Democracia" (del griego demos: pueblo + kratos: poder/gobierno).',
+              8: 'Cuestionario Formativo: 5 reactivos de comprensión lectora para responder en clase con tinta negra y sin pantalla.'
+            }
+          }
+        ]
+      },
+      media_superior: {
+        label: 'Media Superior (MCCEMS)',
+        framework: 'Marco Curricular Común · Progresiones de Aprendizaje',
+        policyNote: 'Simulación de debate, ejercicios tipo admisión y defensa oral obligatoria en pizarrón.',
+        topics: [
+          {
+            id: 'gases_avanzado',
+            title: 'Ciencias Naturales: Ley combinada y estequiometría de gases',
+            campo: 'Área: Ciencias Naturales, Experimentales y Tecnología',
+            pda: 'Progresión 4: Modela cuantitativamente las transformaciones de la materia y energía en sistemas cerrados.',
+            bookRef: 'Guía MCCEMS + Reactivos UNAM / IPN / UAM',
+            glossary: ['Ley combinada', 'Condiciones normales', 'Masa molar', 'Estequiometría'],
+            sampleCopyReply: 'No te daré el resultado numérico directo. Primero escribe en tu libreta qué variables cambian y cuál permanece constante en tu problema; luego compárteme tu despeje para revisarlo.',
+            sampleQuestionReply: 'Correcto: la ley combinada integra Boyle, Charles y Gay-Lussac en (P1·V1)/T1 = (P2·V2)/T2. Recuerda convertir siempre la temperatura a Kelvin sumando 273.',
+            sampleExampleReply: 'Buen planteamiento con el tanque de oxígeno médico. Verifica las unidades de presión antes de sustituir en la fórmula y llévalo al pizarrón.',
+            teacherOutputs: {
+              1: 'Temario General: Termodinámica básica de gases y preparación para nivel superior.',
+              2: 'Temario Desglosado: Progresiones 3 y 4 del MCCEMS integradas con banco de ejercicios tipo examen de admisión.',
+              3: 'Plan de Clase Mensual: Enfoque por metas de aprendizaje con defensa oral de problemas en 20 minutos.',
+              4: 'Diapositivas Base (5): 1. Meta de aprendizaje; 2. Ecuación combinada; 3. Errores comunes de unidades; 4. Caso real; 5. Reactivos.',
+              5: 'Conceptos Clave: Escala absoluta Kelvin, Ley combinada de los gases, Reactivo limitante.',
+              6: 'Esquema Sugerido: Diagrama de decisiones para elegir la ecuación correcta según las variables dadas.',
+              7: 'Análisis Técnico: Diferencia entre "temperatura estándar" (273 K) y "condiciones ambientales".',
+              8: 'Sección Avanzada (40% del examen): 5 reactivos tipo UNAM/IPN/UAM cronometrados a 20 minutos.'
+            }
+          }
+        ]
+      }
+    };
+
+    const TEACHER_STEP_LABELS = [
+      '1. Temario gral.',
+      '2. Temario desglosado',
+      '3. Plan mensual',
+      '4. Diapos (4–5)',
+      '5. Conceptos',
+      '6. Esquema',
+      '7. Análisis palabras',
+      '8. Cuestionario / Reactivos'
+    ];
+
+    // Prototipo: toda la lógica es local, demostrativa y sin procesamiento de IA.
+    const CLASS_SEQUENCE = [
+      {id:'c1',title:'Apertura, orden y frase reflexiva',mins:10,desc:'Lugar, fecha, título en pizarrón y análisis breve de la frase del día.'},
+      {id:'c2',title:'Revisión de tarea en libreta',mins:15,desc:'Verificación de preguntas previas, glosario y ejemplos propios.'},
+      {id:'c3',title:'Lectura comentada y esquema (sin pantallas)',mins:30,desc:'Lectura en voz alta, análisis semántico y mapa conceptual manuscrito.'},
+      {id:'c4',title:'Exposición y defensa oral',mins:20,desc:'Exposición de estudiantes y preguntas guiadas.'},
+      {id:'c5',title:'Cierre y acuerdos',mins:15,desc:'Conclusiones y consignación de tareas.'}
+    ];
+    const state = { view:'proposal', level:'secundaria', topicId:'leyes_gases', steps:[false,false,false,false], classDone:[], teacherEdits:{}, transcript:[] };
+    const byId = id => document.getElementById(id);
+    const node = (tag, text, cls='') => {
+      const n=document.createElement(tag); if(cls)n.className=cls;
+      n.textContent=text; return n;
+    };
+    const currentTopic = () => CURRICULUM[state.level].topics.find(t=>t.id===state.topicId) || CURRICULUM[state.level].topics[0];
+    function switchView(view) {
+      state.view = view;
+      ['proposal','student','teacher'].forEach(key => {
+        byId('view-'+key).classList.toggle('hidden',key!==view);
+        const b=byId('tab-'+key);
+        b.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition ' + (key===view?'bg-white text-emerald-950 shadow-sm':'text-emerald-100 hover:bg-emerald-800/70');
+      });
+      byId('curriculum-bar').classList.toggle('hidden',view==='proposal');
+      if(view==='student'){renderStudent();} if(view==='teacher'){renderTeacher();}
+    }
+    window.switchView = switchView;
+    function setLevel(level){
+      state.level=level;state.topicId=CURRICULUM[level].topics[0].id;
+      state.steps=[false,false,false,false];state.transcript=[];state.teacherEdits={};
+      renderSelector();renderStudent();renderTeacher();
+    }
+    function renderSelector(){
+      document.querySelectorAll('.level-btn').forEach(el=>{
+        const active=el.dataset.level===state.level;
+        el.className='level-btn px-3 py-1.5 rounded-lg text-sm font-medium border transition '+(active?'border-emerald-700 bg-emerald-50 text-emerald-900':'border-slate-300 bg-white text-slate-700 hover:bg-slate-100');
+      });
+      const select=byId('topic-select');select.replaceChildren();
+      CURRICULUM[state.level].topics.forEach(t=>{let o=document.createElement('option');o.value=t.id;o.textContent=t.title;select.appendChild(o)});
+      select.value=state.topicId;
+      const topic=currentTopic(), meta=CURRICULUM[state.level];
+      const banner=byId('curriculum-banner');banner.replaceChildren();
+      [ ['Marco',meta.framework], ['Tema / referencia orientativa',topic.bookRef], ['Política de uso',meta.policyNote] ].forEach(([k,v])=>{
+        let b=node('div', '', 'rounded-lg bg-slate-50 border border-slate-200 px-3 py-2');
+        b.append(node('div',k,'font-semibold text-emerald-900 text-xs'),node('div',v,'mt-1 text-sm text-slate-700')); banner.appendChild(b);
+      });
+    }
+    function appendChat(author, content){state.transcript.push({author,content});drawChat();}
+    function drawChat(){
+      const log=byId('chat-log');log.replaceChildren();
+      if(!state.transcript.length){log.appendChild(node('p','Demostración: elige una prueba rápida o escribe una pregunta. Las respuestas son ejemplos predefinidos, no generados por una IA.','text-xs text-slate-500 p-3 border border-dashed border-slate-300 rounded-lg'));return;}
+      state.transcript.forEach(m=>{const mine=m.author==='Usuario';const b=node('div','', 'rounded-xl p-3 text-sm '+(mine?'ml-8 bg-emerald-50 border border-emerald-200':'mr-8 bg-slate-100 border border-slate-200'));b.append(node('div',m.author,'font-bold text-xs mb-1'),node('div',m.content,'whitespace-pre-wrap'));log.appendChild(b);});
+    }
+    function chooseReply(type){
+      const topic=currentTopic();
+      const label={copy:'Resuelve mi tarea completa',question:'Tengo una pregunta sobre el tema',example:'Quiero plantear un ejemplo cotidiano'}[type];
+      appendChat('Usuario',label);
+      appendChat('Tutor (simulación)', ({copy:topic.sampleCopyReply,question:topic.sampleQuestionReply,example:topic.sampleExampleReply})[type]);
+    }
+    function simulateInput(text){
+      appendChat('Usuario',text);
+      const t=text.toLowerCase();const p=currentTopic();
+      const looksCopy=/(hazme|resuelve|copia|dame las respuestas|contesta mi tarea|haz la tarea|respuesta directa|ensayo completo)/i.test(t);
+      appendChat('Tutor (simulación)', looksCopy?p.sampleCopyReply:p.sampleQuestionReply);
+    }
+    function renderStudent(){
+      drawChat();
+      const t=currentTopic();
+      const gl=byId('glossary-box');gl.replaceChildren();
+      t.glossary.forEach(word=>gl.appendChild(node('span',word,'text-xs bg-slate-100 border border-slate-200 rounded-md px-2 py-1')));
+      const labels=['Escribí una pregunta propia','Consulté el texto indicado','Construí un ejemplo personal','Preparé mi esquema en libreta'];
+      const list=byId('student-steps');list.replaceChildren();
+      labels.forEach((label,i)=>{
+        let l=document.createElement('label');l.className='flex items-center gap-2 text-sm p-2 rounded-lg border border-slate-200 bg-slate-50 cursor-pointer';
+        let box=document.createElement('input');box.type='checkbox';box.checked=state.steps[i];box.className='accent-emerald-800 w-4 h-4';box.addEventListener('change',()=>{state.steps[i]=box.checked;renderNotebook();});
+        l.append(box,node('span',label));list.appendChild(l);
+      }); renderNotebook();
+    }
+    function renderNotebook(){
+      byId('steps-badge').textContent=`${state.steps.filter(Boolean).length} / 4 pasos`;
+      const b=byId('notebook-preview');b.replaceChildren();
+      b.append(node('p','Tema: '+currentTopic().title,'font-semibold'));
+      b.append(node('p','Referencia ilustrativa: '+currentTopic().bookRef));
+      b.append(node('p','Pasos realizados: '+(state.steps.map((v,i)=>v?i+1:null).filter(Boolean).join(', ')||'ninguno')));
+      b.append(node('p','Este registro no se envía ni almacena en ningún servidor.','italic text-xs'));
+    }
+    const teacherValue = key => state.teacherEdits[key] ?? currentTopic().teacherOutputs[key] ?? '';
+    function renderTeacher(){
+      const buttons=byId('teacher-step-buttons');buttons.replaceChildren();
+      TEACHER_STEP_LABELS.forEach((label,i)=>{let key=i+1;let b=node('button',label,'teacher-step-btn px-2 py-2 rounded-lg border border-slate-200 text-xs hover:bg-emerald-50 text-slate-700');b.type='button';b.addEventListener('click',()=>selectTeacherStep(key));buttons.appendChild(b);});
+      selectTeacherStep(1);renderClassSequence();
+    }
+    function selectTeacherStep(key){
+      state.teacherStep=key;
+      byId('teacher-output-title').textContent=TEACHER_STEP_LABELS[key-1];
+      const editor=byId('teacher-output-editor');editor.value=teacherValue(key);
+      document.querySelectorAll('.teacher-step-btn').forEach((b,i)=>{
+        b.classList.toggle('bg-emerald-100',i===key-1);b.classList.toggle('border-emerald-700',i===key-1);
+      });
+    }
+    function renderClassSequence(){
+      const cont=byId('classroom-sequence');cont.replaceChildren();
+      CLASS_SEQUENCE.forEach(item=>{
+        let row=document.createElement('label');row.className='flex items-start gap-2 border-b border-slate-100 pb-2 text-xs cursor-pointer';
+        let input=document.createElement('input');input.type='checkbox';input.checked=state.classDone.includes(item.id);
+        input.addEventListener('change',()=>{state.classDone=input.checked?[...state.classDone,item.id]:state.classDone.filter(x=>x!==item.id);renderClassSequence();});
+        let txt=document.createElement('div');txt.append(node('p',`${item.mins} min · ${item.title}`,'font-semibold text-slate-800'),node('p',item.desc,'text-slate-600'));
+        row.append(input,txt);cont.appendChild(row);
+      });
+      const elapsed=CLASS_SEQUENCE.filter(x=>state.classDone.includes(x.id)).reduce((s,v)=>s+v.mins,0);
+      byId('class-progress-text').textContent=`${elapsed} / 90 min`;
+      byId('class-progress-bar').style.width=`${Math.min(100,elapsed/90*100)}%`;
+    }
+    function downloadText(name,content,mime){
+      const blob=new Blob([content],{type:mime});const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
+    function teacherText(){return [currentTopic().title, ...TEACHER_STEP_LABELS.map((v,i)=>`## ${v}\n${teacherValue(i+1)}`), '\nSecuencia en aula (90 min):', ...CLASS_SEQUENCE.map(x=>`${x.mins} min · ${x.title} — ${x.desc}`)].join('\n\n');}
+    function studentText(){return ['Bitácora demostrativa de estudiante','Tema: '+currentTopic().title,'Referencia: '+currentTopic().bookRef, 'Pasos: '+state.steps.map((v,i)=>v?(i+1):'').filter(Boolean).join(', '),'Esta ficha se genera localmente; no contiene un expediente escolar.'].join('\n');}
+    function printText(title,txt){
+      const el=byId('print-sheet');el.replaceChildren();
+      el.append(node('h1',title,'text-xl font-semibold mb-3'),node('p','PROTOTIPO INDEPENDIENTE — DEMOSTRACIÓN SIMULADA','text-sm mb-4'),node('pre',txt,'whitespace-pre-wrap text-xs'));
+      el.classList.remove('hidden');window.print();setTimeout(()=>el.classList.add('hidden'),700);
+    }
+    // Tab actions
+    ['proposal','student','teacher'].forEach(key=>byId('tab-'+key).addEventListener('click',()=>switchView(key)));
+    document.querySelectorAll('.level-btn').forEach(el=>el.addEventListener('click',()=>setLevel(el.dataset.level)));
+    byId('topic-select').addEventListener('change',e=>{state.topicId=e.target.value;state.steps=[false,false,false,false];state.transcript=[];state.teacherEdits={};renderSelector();renderStudent();renderTeacher();});
+    byId('btn-test-copy').addEventListener('click',()=>chooseReply('copy'));
+    byId('btn-test-question').addEventListener('click',()=>chooseReply('question'));
+    byId('btn-test-example').addEventListener('click',()=>chooseReply('example'));
+    byId('student-form').addEventListener('submit',e=>{e.preventDefault();const t=byId('student-input').value.trim();if(!t)return;simulateInput(t);byId('student-input').value='';});
+    byId('teacher-output-editor').addEventListener('input',e=>{state.teacherEdits[state.teacherStep]=e.target.value;});
+    byId('btn-export-teacher').addEventListener('click',()=>downloadText('SEP_IA_demo_docente.md',teacherText(),'text/markdown;charset=utf-8'));
+    byId('btn-export-student').addEventListener('click',()=>downloadText('SEP_IA_demo_estudiante.txt',studentText(),'text/plain;charset=utf-8'));
+    byId('btn-print-proposal').addEventListener('click',()=>printText('SEP-IA — Propuesta ejecutiva','Prototipo de apoyo curricular regulado.\nTres pilares: bloqueo socrático anti-copiado, aula sin pantallas, reducción administrativa docente.\nEvaluación presencial: 60% examen, 20% libreta, 20% defensa oral.\nModelo ilustrativo pendiente de validación curricular y de campo.'));
+    byId('btn-print-student').addEventListener('click',()=>printText('SEP-IA — Ficha para libreta',studentText()));
+    byId('btn-print-teacher').addEventListener('click',()=>printText('SEP-IA — Planeación docente',teacherText()));
+    renderSelector(); renderStudent();renderTeacher();switchView('proposal');
+  </script>
+</body>
+</html>
