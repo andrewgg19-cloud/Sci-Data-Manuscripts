@@ -1,5 +1,9 @@
 # Ciencias Biológicas
 
+## Consulta mundial gratuita
+
+**[Abrir índice de consulta gratuita de los 118 elementos](CONSULTA_GRATUITA.md)** · Incluye tabla en español e inglés, guía docente, actividades y base de datos para buscar por nombre o símbolo.
+
 **Andrés Germán García — Investigador independiente.**
 
 ## Tabla periódica de lectura biológica
