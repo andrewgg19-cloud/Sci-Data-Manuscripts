@@ -1,5 +1,9 @@
 # Sci-Data-Manuscripts
 
+## Consulta mundial gratuita: tabla periódica de lectura biológica
+
+**[Abrir la tabla biológica — 118 elementos, consulta gratuita](Ciencias_Biologicas/CONSULTA_GRATUITA.md)** · Material en español e inglés, con guía docente, actividades, manuscrito y datos. Acceso público sin pago; la propuesta es didáctica y no sustituye la tabla periódica convencional.
+
 Colección de trabajos de **Andrés Germán García**, también firmado como **Germán García Andrés**. Investigador independiente, México.
 
 Manuscritos, ensayos, código, datos, figuras y realizaciones sonoras reunidos en las cuatro carpetas iniciales y las incorporaciones de Ciencias Biológicas aportadas por el autor. Se conservan los textos, resultados y versiones originales; los ZIP interiores se despliegan en carpetas terminadas en `_contenido`.
