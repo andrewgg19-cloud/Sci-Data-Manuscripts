@@ -1,6 +1,6 @@
 # Manuscritos y documentos PDF
 
-Autor de la colección: Andrés Germán García, también firmado Germán García Andrés.
+Autor de la colección: Andrés Germán García. Cita bibliográfica: Germán García, A.
 
 Los documentos conservan sus bytes originales. Los enlaces siguientes abren directamente los PDF en GitHub; cada archivo dispone de descarga. Cada PDF con contenido idéntico aparece una sola vez. Si los archivos difieren, se conservan ambas versiones. Las rutas originales y la procedencia siguen en el [inventario completo](inventario.csv).
 
