@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Use the following author metadata when citing this repository. For individual works, cite the corresponding publication."
+title: "Sci-Data-Manuscripts"
+authors:
+  - family-names: "Germán García"
+    given-names: "Andrés"
+repository-code: "https://github.com/andrewgg19-cloud/Sci-Data-Manuscripts"
