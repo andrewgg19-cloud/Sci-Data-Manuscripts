@@ -10,7 +10,7 @@ Manuscritos, ensayos, código, datos, figuras y realizaciones sonoras reunidos e
 
 ## PDF de acceso directo
 
-[Consultar y descargar los manuscritos y documentos PDF](catalogo/MANUSCRITOS_PDF.md). Los PDF del catálogo original se publican también como archivos directos, con tamaño y SHA-256 comprobados.
+[Consultar y descargar los manuscritos y documentos PDF](catalogo/MANUSCRITOS_PDF.md). El inventario histórico corresponde a los [archivos originales](https://github.com/andrewgg19-cloud/Sci-Data-Manuscripts/tree/6c7779268c896ed4ffa05d843d44bb6eec2dcf4b). El [registro de correcciones de autoría](catalogo/autoria_pdf.csv) permite verificar las huellas SHA-256 anteriores y actuales de los PDF corregidos.
 
 ## Explorar los trabajos
 

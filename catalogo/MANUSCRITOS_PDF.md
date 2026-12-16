@@ -2,7 +2,7 @@
 
 Autor de la colección: Andrés Germán García. Cita bibliográfica: Germán García, A.
 
-Los documentos conservan sus bytes originales. Los enlaces siguientes abren directamente los PDF en GitHub; cada archivo dispone de descarga. Cada PDF con contenido idéntico aparece una sola vez. Si los archivos difieren, se conservan ambas versiones. Las rutas originales y la procedencia siguen en el [inventario completo](inventario.csv).
+Se corrigió la autoría de Andrés Germán García en 106 PDF. Las fechas internas y los DOI se conservaron. Se pueden consultar [los originales](https://github.com/andrewgg19-cloud/Sci-Data-Manuscripts/tree/6c7779268c896ed4ffa05d843d44bb6eec2dcf4b) y [comparar las huellas SHA-256](autoria_pdf.csv). Los enlaces siguientes abren directamente los PDF en GitHub; cada archivo dispone de descarga. Cada PDF con contenido idéntico aparece una sola vez. Si los archivos difieren, se conservan ambas versiones. Las rutas originales y la procedencia siguen en el [inventario completo](inventario.csv).
 
 - [Ciencias_Biologicas/Tabla-Periodica-Biologica-Corregida(2).pdf](../Ciencias_Biologicas/Tabla-Periodica-Biologica-Corregida%282%29.pdf)
 - [Estadistica_y_probabilidad/AGG (3).pdf](../Estadistica_y_probabilidad/AGG%20%283%29.pdf)
