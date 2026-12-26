@@ -30,7 +30,6 @@ Registros cuyo contenido se mantiene separado de los documentos editoriales abie
 * **Nota sobre la hipótesis de Riemann:** se conserva estrictamente con **alcance condicional**. No constituye ni pretende ser una demostración general ni una validación de algoritmos de uso práctico.
 * **Capacidad Triádica:** se gestiona como **proyecto independiente** de *Forecaster*.
 * **Otros repositorios / suplementos relacionados:**
-  * *Rosetta* (sonificación matemática — depósitos en Zenodo)
   * *German-Gamma* (framework en Python en GitHub)
 
 ---
