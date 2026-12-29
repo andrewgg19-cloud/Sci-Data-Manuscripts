@@ -30,7 +30,7 @@ Registros cuyo contenido se mantiene separado de los documentos editoriales abie
 * **Nota sobre la hipótesis de Riemann:** se conserva estrictamente con **alcance condicional**. No constituye ni pretende ser una demostración general ni una validación de algoritmos de uso práctico.
 * **Capacidad Triádica:** se gestiona como **proyecto independiente** de *Forecaster*.
 * **Otros repositorios / suplementos relacionados:**
-  * *German-Gamma* (framework en Python en GitHub)
+  * [German-Gamma](https://github.com/andrewgg19-cloud/German-Gamma/blob/b897f8f25c55772dc3a0366008f7fbc90ae6d01a/NUCLEO.md) · [Correspondencia entre el marco vigente y v5.5–v5.8](Estadistica_y_probabilidad/GERMAN_GAMMA.md)
 
 ---
 
